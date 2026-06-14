@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Analyzer",
+  "description": "Lumina Il2Cpp Analyzer & Patcher",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
